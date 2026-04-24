@@ -1,0 +1,47 @@
+Fmodel time: 0.22399s
+Divcorre time: 36.42153s
+total 1 Source
+第1个频点: 0.001000
+v0Assembly time: 39.28558s
+A Bid(4692)
+A Bid(15436)
+A Bid(20128)
+A Bid(24820)
+A Bid(35564)
+A Bid(40256)
+A Bid(62016)
+第一类边界棱边总数: 62016
+A 2
+A 3
+A 4
+A 5
+A change v
+A 6
+相对残差为: 0.00014028
+v1Assembly time: 1907.88336s
+A Bid(4692)
+A Bid(15436)
+A Bid(20128)
+A Bid(24820)
+A Bid(35564)
+A Bid(40256)
+A Bid(62016)
+第一类边界棱边总数: 62016
+A 2
+A 3
+A 4
+A 5
+A change v
+A 6
+相对残差为: 0.000116848
+v2Assembly time: 1899.07740s
+PhaseXX mid: 47.1231
+PhaseXY mid: 48.5116
+PhaseYX mid: 48.5908
+PhaseYY mid: 46.9801
+RseXX mid: 0.000206665
+RseXY mid: 7.79959
+RseYX mid: 7.96239
+RseYY mid: 0.000210818
+第1个频点 time: 3847.38102s
+total time: 3884.17328s
